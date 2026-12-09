@@ -126,7 +126,7 @@
 
 ![图 8：英雄前中期强度与终局胜率象限](figures/08_champion_archetypes.png)
 
-- 对 167 名出场 ≥500 场的英雄进行 K-Means 聚类（Silhouette = 0.2191），清晰划分为四类生态：**前期强势版本之子（37 名）**、**中后期发力大核（32 名）**、**对线强势难终结（51 名）**与**弱势/高难度英雄（47 名）**，交互探索版见 [09_champion_archetypes_interactive.html](figures/09_champion_archetypes_interactive.html)。
+- 对 167 名出场 ≥500 场的英雄进行 K-Means 聚类（Silhouette = 0.2191），清晰划分为四类生态：**前期强势版本之子（37 名）**、**中后期发力大核（32 名）**、**对线强势难终结（51 名）**与**弱势/高难度英雄（47 名）**，交互探索版见 [09_champion_archetypes_interactive.html](https://ryshcyn.github.io/lol-match-dynamics-analytics/reports/figures/09_champion_archetypes_interactive.html)。
 - 15 分钟成装胜率 Top 3 为 **梅贾的窃魂卷（78.98%）**、**无尽之刃（71.03%）**、**纳沃利迅刃（69.81%）**。**口径警示**：此类高胜率包含显著的**选择偏差（Win-More Bias）**——能在 15 分钟前买出 3,400 金无尽之刃或出窃魂卷的玩家本就处于大优势对局，不可直接等同于装备本身超模。
 
 ---

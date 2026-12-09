@@ -121,7 +121,7 @@ At 15 minutes, **Team Gold Diff (37.04%)**, **Team XP Diff (17.22%)**, and **Dra
 
 ![Figure 8: Champion Early-Game Power vs. Overall Win Rate](figures_en/08_champion_archetypes.png)
 
-- K-Means clustering across 167 champions (≥500 games, Silhouette = 0.2191) partitions the roster into four actionable archetypes: **Early Snowballers (37)**, **Late Scalers (32)**, **Lane-Only Bullies (51)**, and **Underperforming / High-Skill (47)** (interactive explorer: [09_champion_archetypes_interactive.html](figures_en/09_champion_archetypes_interactive.html)).
+- K-Means clustering across 167 champions (≥500 games, Silhouette = 0.2191) partitions the roster into four actionable archetypes: **Early Snowballers (37)**, **Late Scalers (32)**, **Lane-Only Bullies (51)**, and **Underperforming / High-Skill (47)** (interactive explorer: [09_champion_archetypes_interactive.html](https://ryshcyn.github.io/lol-match-dynamics-analytics/reports/figures_en/09_champion_archetypes_interactive.html)).
 - Top 15-minute completed item win rates are **Mejai's Soulstealer (78.98%)**, **Infinity Edge (71.03%)**, and **Navori Flickerblade (69.81%)**. **Selection-Bias Caveat**: Completing an expensive 3,400g item or purchasing Mejai's before 15 minutes primarily selects for already-snowballing games ("win-more" bias) and must not be interpreted as direct causal item strength.
 
 ---

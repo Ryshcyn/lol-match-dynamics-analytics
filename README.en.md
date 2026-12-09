@@ -1,6 +1,6 @@
 # League of Legends Match Dynamics & System Balance Analytics
 
-[中文主页](README.md) · [English Analysis Report](reports/analysis_report.en.md) · [中文深度分析报告](reports/analysis_report.md) · [Executed Walkthrough Notebook](notebooks/lol_match_dynamics_walkthrough.ipynb) · [Interactive Champion Explorer](reports/figures_en/09_champion_archetypes_interactive.html)
+[中文主页](README.md) · [English Analysis Report](reports/analysis_report.en.md) · [中文深度分析报告](reports/analysis_report.md) · [Executed Walkthrough Notebook](notebooks/lol_match_dynamics_walkthrough.ipynb) · [Interactive Champion Explorer](https://ryshcyn.github.io/lol-match-dynamics-analytics/reports/figures_en/09_champion_archetypes_interactive.html)
 
 **Macro snowball dynamics, objective-to-gold equivalence, elemental drake balance, and real-time win-probability attribution across 2.11 million ranked 5-minute timeline snapshots.**
 

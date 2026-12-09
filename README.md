@@ -1,6 +1,6 @@
 # League of Legends Match Dynamics & Numerical Balance Analytics
 
-[English Overview](README.en.md) · [中文深度分析报告](reports/analysis_report.md) · [English Analysis Report](reports/analysis_report.en.md) · [已执行分析 Notebook](notebooks/lol_match_dynamics_walkthrough.ipynb) · [交互式英雄象限图](reports/figures/09_champion_archetypes_interactive.html)
+[English Overview](README.en.md) · [中文深度分析报告](reports/analysis_report.md) · [English Analysis Report](reports/analysis_report.en.md) · [已执行分析 Notebook](notebooks/lol_match_dynamics_walkthrough.ipynb) · [交互式英雄象限图](https://ryshcyn.github.io/lol-match-dynamics-analytics/reports/figures/09_champion_archetypes_interactive.html)
 
 **基于 211 万条排位 5 分钟时间轴快照的宏观滚雪球、地图资源等价经济与实时胜率归因分析。**
 
