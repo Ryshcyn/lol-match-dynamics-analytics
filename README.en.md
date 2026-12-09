@@ -1,6 +1,6 @@
 # League of Legends Match Dynamics & System Balance Analytics
 
-[中文主页](README.md) · [English Analysis Report](reports/analysis_report.en.md) · [中文深度分析报告](reports/analysis_report.md) · [Executed Walkthrough Notebook](notebooks/lol_match_dynamics_walkthrough.ipynb) · [Interactive Champion Explorer](https://ryshcyn.github.io/lol-match-dynamics-analytics/reports/figures_en/09_champion_archetypes_interactive.html)
+[Live Interactive BI Dashboard](https://lol-match-dynamics-analytics-hdczfd56uayzenzx8btddl.streamlit.app/) · [中文主页](README.md) · [English Analysis Report](reports/analysis_report.en.md) · [中文深度分析报告](reports/analysis_report.md) · [Executed Walkthrough Notebook](notebooks/lol_match_dynamics_walkthrough.ipynb) · [Interactive Champion Explorer](https://ryshcyn.github.io/lol-match-dynamics-analytics/reports/figures_en/09_champion_archetypes_interactive.html)
 
 **Macro snowball dynamics, objective-to-gold equivalence, elemental drake balance, and real-time win-probability attribution across 2.11 million ranked 5-minute timeline snapshots.**
 
@@ -64,7 +64,7 @@ pip install -r requirements.txt
    ```bash
    python -m unittest discover -s tests -v
    ```
-4. Launch the interactive BI dashboard:
+4. Launch the interactive BI dashboard locally (or open the [Live Hosted Dashboard](https://lol-match-dynamics-analytics-hdczfd56uayzenzx8btddl.streamlit.app/)):
    ```bash
    streamlit run app/dashboard.py
    ```
