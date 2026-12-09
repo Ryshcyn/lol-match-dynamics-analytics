@@ -1,0 +1,581 @@
+{
+  "data_audit": {
+    "dim_match_rows": 39954,
+    "dim_participant_rows": 399540,
+    "dim_champion_rows": 173,
+    "dim_item_rows": 635,
+    "fact_interval_rows": 2108090,
+    "fk_join_coverage_pct": 100.0,
+    "date_min": "2024-02-21",
+    "date_max": "2026-01-30",
+    "distinct_patches": 85,
+    "overall_blue_win_rate_pct": 49.81,
+    "overall_avg_duration_min": 27.85,
+    "unknown_position_rows": 66,
+    "unknown_position_pct": 0.0165
+  },
+  "rank_summary": [
+    {
+      "rank_tier": "Apex (Master+)",
+      "matches": 24954,
+      "match_share_pct": 62.46,
+      "avg_duration_min": 27.55,
+      "median_duration_min": 27.78,
+      "blue_win_rate_pct": 51.71
+    },
+    {
+      "rank_tier": "Diamond",
+      "matches": 10546,
+      "match_share_pct": 26.4,
+      "avg_duration_min": 28.18,
+      "median_duration_min": 28.37,
+      "blue_win_rate_pct": 46.37
+    },
+    {
+      "rank_tier": "Emerald & Below",
+      "matches": 3474,
+      "match_share_pct": 8.69,
+      "avg_duration_min": 28.91,
+      "median_duration_min": 29.25,
+      "blue_win_rate_pct": 47.47
+    },
+    {
+      "rank_tier": "Unranked",
+      "matches": 980,
+      "match_share_pct": 2.45,
+      "avg_duration_min": 28.47,
+      "median_duration_min": 28.66,
+      "blue_win_rate_pct": 46.73
+    }
+  ],
+  "rank_lead_conversion_test": {
+    "apex_samples": 15398,
+    "apex_conversion_pct": 84.02,
+    "lower_rank_samples": 2007,
+    "lower_rank_conversion_pct": 82.56,
+    "lift_pp": 1.46,
+    "chi2_stat": 2.6996,
+    "p_value": 0.10037350374883225
+  },
+  "snowball_elasticity": [
+    {
+      "minute": 5,
+      "sample_matches": 39512,
+      "log_odds_per_1k_gold": 0.6338,
+      "marginal_win_pp_per_1k_at_even": 15.84,
+      "win_prob_at_plus_2k_pct": 77.91,
+      "win_prob_at_plus_4k_pct": 92.61
+    },
+    {
+      "minute": 10,
+      "sample_matches": 39385,
+      "log_odds_per_1k_gold": 0.536,
+      "marginal_win_pp_per_1k_at_even": 13.4,
+      "win_prob_at_plus_2k_pct": 74.13,
+      "win_prob_at_plus_4k_pct": 89.33
+    },
+    {
+      "minute": 15,
+      "sample_matches": 39265,
+      "log_odds_per_1k_gold": 0.3902,
+      "marginal_win_pp_per_1k_at_even": 9.75,
+      "win_prob_at_plus_2k_pct": 67.99,
+      "win_prob_at_plus_4k_pct": 82.25
+    },
+    {
+      "minute": 20,
+      "sample_matches": 36216,
+      "log_odds_per_1k_gold": 0.3581,
+      "marginal_win_pp_per_1k_at_even": 8.95,
+      "win_prob_at_plus_2k_pct": 66.38,
+      "win_prob_at_plus_4k_pct": 80.16
+    },
+    {
+      "minute": 25,
+      "sample_matches": 30349,
+      "log_odds_per_1k_gold": 0.3524,
+      "marginal_win_pp_per_1k_at_even": 8.8,
+      "win_prob_at_plus_2k_pct": 65.68,
+      "win_prob_at_plus_4k_pct": 79.48
+    }
+  ],
+  "objective_gold_equivalence": [
+    {
+      "minute": 15,
+      "feature": "team_xp_diff_k",
+      "objective_label": "团队经验差 (+1,000 XP)",
+      "log_odds_coef": 0.1067,
+      "odds_ratio": 1.1126,
+      "gold_equivalent": 375.8,
+      "sample_matches": 39265
+    },
+    {
+      "minute": 15,
+      "feature": "team_tower_diff",
+      "objective_label": "防御塔 (+1 Tower)",
+      "log_odds_coef": 0.0542,
+      "odds_ratio": 1.0556,
+      "gold_equivalent": 190.8,
+      "sample_matches": 39265
+    },
+    {
+      "minute": 15,
+      "feature": "team_dragon_diff",
+      "objective_label": "元素亚龙 (+1 Dragon)",
+      "log_odds_coef": 0.2919,
+      "odds_ratio": 1.339,
+      "gold_equivalent": 1028.6,
+      "sample_matches": 39265
+    },
+    {
+      "minute": 15,
+      "feature": "team_void_grub_diff",
+      "objective_label": "虚空巢虫 (+1 Void Grub)",
+      "log_odds_coef": 0.0195,
+      "odds_ratio": 1.0197,
+      "gold_equivalent": 68.8,
+      "sample_matches": 39265
+    },
+    {
+      "minute": 15,
+      "feature": "team_herald_diff",
+      "objective_label": "峡谷先锋 (+1 Herald)",
+      "log_odds_coef": 0.0004,
+      "odds_ratio": 1.0004,
+      "gold_equivalent": 1.3,
+      "sample_matches": 39265
+    },
+    {
+      "minute": 20,
+      "feature": "team_xp_diff_k",
+      "objective_label": "团队经验差 (+1,000 XP)",
+      "log_odds_coef": 0.1104,
+      "odds_ratio": 1.1167,
+      "gold_equivalent": 468.5,
+      "sample_matches": 36216
+    },
+    {
+      "minute": 20,
+      "feature": "team_tower_diff",
+      "objective_label": "防御塔 (+1 Tower)",
+      "log_odds_coef": 0.025,
+      "odds_ratio": 1.0253,
+      "gold_equivalent": 105.9,
+      "sample_matches": 36216
+    },
+    {
+      "minute": 20,
+      "feature": "team_dragon_diff",
+      "objective_label": "元素亚龙 (+1 Dragon)",
+      "log_odds_coef": 0.2637,
+      "odds_ratio": 1.3018,
+      "gold_equivalent": 1119.5,
+      "sample_matches": 36216
+    },
+    {
+      "minute": 20,
+      "feature": "team_void_grub_diff",
+      "objective_label": "虚空巢虫 (+1 Void Grub)",
+      "log_odds_coef": 0.0039,
+      "odds_ratio": 1.0039,
+      "gold_equivalent": 16.7,
+      "sample_matches": 36216
+    },
+    {
+      "minute": 20,
+      "feature": "team_herald_diff",
+      "objective_label": "峡谷先锋 (+1 Herald)",
+      "log_odds_coef": 0.0401,
+      "odds_ratio": 1.0409,
+      "gold_equivalent": 170.2,
+      "sample_matches": 36216
+    },
+    {
+      "minute": 20,
+      "feature": "team_baron_diff",
+      "objective_label": "纳什男爵 (+1 Baron)",
+      "log_odds_coef": 0.0,
+      "odds_ratio": 1.0,
+      "gold_equivalent": 0.0,
+      "sample_matches": 36216
+    }
+  ],
+  "elemental_dragons_20m": [
+    {
+      "dragon_col": "team_dragons_water",
+      "dragon_label": "海洋亚龙 (Water)",
+      "samples": 15354,
+      "win_rate_pct": 67.29,
+      "ci_95_half_pp": 0.74
+    },
+    {
+      "dragon_col": "team_dragons_hextech",
+      "dragon_label": "海克斯亚龙 (Hextech)",
+      "samples": 15318,
+      "win_rate_pct": 67.29,
+      "ci_95_half_pp": 0.74
+    },
+    {
+      "dragon_col": "team_dragons_air",
+      "dragon_label": "云端亚龙 (Air)",
+      "samples": 15419,
+      "win_rate_pct": 66.46,
+      "ci_95_half_pp": 0.75
+    },
+    {
+      "dragon_col": "team_dragons_earth",
+      "dragon_label": "山脉亚龙 (Earth)",
+      "samples": 15530,
+      "win_rate_pct": 66.44,
+      "ci_95_half_pp": 0.74
+    },
+    {
+      "dragon_col": "team_dragons_fire",
+      "dragon_label": "炼狱亚龙 (Fire)",
+      "samples": 15416,
+      "win_rate_pct": 66.21,
+      "ci_95_half_pp": 0.75
+    },
+    {
+      "dragon_col": "team_dragons_chemtech",
+      "dragon_label": "炼金亚龙 (Chemtech)",
+      "samples": 15566,
+      "win_rate_pct": 65.54,
+      "ci_95_half_pp": 0.75
+    }
+  ],
+  "role_carry_sensitivity": [
+    {
+      "minute": 10,
+      "position": "TOP",
+      "samples": 78753,
+      "marginal_win_pp_per_1k": 10.5,
+      "win_rate_ahead_1k_pct": 65.11,
+      "ahead_1k_samples": 11807
+    },
+    {
+      "minute": 10,
+      "position": "JUNGLE",
+      "samples": 79130,
+      "marginal_win_pp_per_1k": 15.94,
+      "win_rate_ahead_1k_pct": 70.64,
+      "ahead_1k_samples": 8890
+    },
+    {
+      "minute": 10,
+      "position": "MIDDLE",
+      "samples": 78758,
+      "marginal_win_pp_per_1k": 14.98,
+      "win_rate_ahead_1k_pct": 69.64,
+      "ahead_1k_samples": 9082
+    },
+    {
+      "minute": 10,
+      "position": "BOTTOM",
+      "samples": 79012,
+      "marginal_win_pp_per_1k": 14.16,
+      "win_rate_ahead_1k_pct": 70.05,
+      "ahead_1k_samples": 11646
+    },
+    {
+      "minute": 10,
+      "position": "UTILITY",
+      "samples": 78192,
+      "marginal_win_pp_per_1k": 20.02,
+      "win_rate_ahead_1k_pct": 71.33,
+      "ahead_1k_samples": 2438
+    },
+    {
+      "minute": 15,
+      "position": "TOP",
+      "samples": 78513,
+      "marginal_win_pp_per_1k": 7.62,
+      "win_rate_ahead_1k_pct": 64.72,
+      "ahead_1k_samples": 22999
+    },
+    {
+      "minute": 15,
+      "position": "JUNGLE",
+      "samples": 78883,
+      "marginal_win_pp_per_1k": 13.31,
+      "win_rate_ahead_1k_pct": 71.82,
+      "ahead_1k_samples": 18644
+    },
+    {
+      "minute": 15,
+      "position": "MIDDLE",
+      "samples": 78521,
+      "marginal_win_pp_per_1k": 12.33,
+      "win_rate_ahead_1k_pct": 71.07,
+      "ahead_1k_samples": 19025
+    },
+    {
+      "minute": 15,
+      "position": "BOTTOM",
+      "samples": 78772,
+      "marginal_win_pp_per_1k": 11.15,
+      "win_rate_ahead_1k_pct": 71.67,
+      "ahead_1k_samples": 23272
+    },
+    {
+      "minute": 15,
+      "position": "UTILITY",
+      "samples": 77956,
+      "marginal_win_pp_per_1k": 20.82,
+      "win_rate_ahead_1k_pct": 75.95,
+      "ahead_1k_samples": 8743
+    },
+    {
+      "minute": 20,
+      "position": "TOP",
+      "samples": 72416,
+      "marginal_win_pp_per_1k": 6.53,
+      "win_rate_ahead_1k_pct": 64.99,
+      "ahead_1k_samples": 24430
+    },
+    {
+      "minute": 20,
+      "position": "JUNGLE",
+      "samples": 72748,
+      "marginal_win_pp_per_1k": 10.71,
+      "win_rate_ahead_1k_pct": 71.9,
+      "ahead_1k_samples": 22696
+    },
+    {
+      "minute": 20,
+      "position": "MIDDLE",
+      "samples": 72423,
+      "marginal_win_pp_per_1k": 9.36,
+      "win_rate_ahead_1k_pct": 69.84,
+      "ahead_1k_samples": 22460
+    },
+    {
+      "minute": 20,
+      "position": "BOTTOM",
+      "samples": 72659,
+      "marginal_win_pp_per_1k": 9.65,
+      "win_rate_ahead_1k_pct": 71.78,
+      "ahead_1k_samples": 24950
+    },
+    {
+      "minute": 20,
+      "position": "UTILITY",
+      "samples": 71910,
+      "marginal_win_pp_per_1k": 18.31,
+      "win_rate_ahead_1k_pct": 75.99,
+      "ahead_1k_samples": 12480
+    }
+  ],
+  "model_metrics": [
+    {
+      "minute": 5,
+      "train_matches": 31609,
+      "test_matches": 7903,
+      "roc_auc": 0.6779,
+      "accuracy_pct": 62.82,
+      "log_loss": 0.6416,
+      "brier_score": 0.2254
+    },
+    {
+      "minute": 10,
+      "train_matches": 31511,
+      "test_matches": 7874,
+      "roc_auc": 0.7727,
+      "accuracy_pct": 70.37,
+      "log_loss": 0.5711,
+      "brier_score": 0.1942
+    },
+    {
+      "minute": 15,
+      "train_matches": 31418,
+      "test_matches": 7847,
+      "roc_auc": 0.8385,
+      "accuracy_pct": 75.72,
+      "log_loss": 0.4938,
+      "brier_score": 0.1641
+    },
+    {
+      "minute": 20,
+      "train_matches": 28998,
+      "test_matches": 7218,
+      "roc_auc": 0.874,
+      "accuracy_pct": 78.8,
+      "log_loss": 0.442,
+      "brier_score": 0.1446
+    },
+    {
+      "minute": 25,
+      "train_matches": 24326,
+      "test_matches": 6023,
+      "roc_auc": 0.9102,
+      "accuracy_pct": 82.73,
+      "log_loss": 0.3784,
+      "brier_score": 0.1212
+    }
+  ],
+  "shap_top_15_at_15m": [
+    {
+      "feature": "team_gold_diff",
+      "feature_zh": "团队经济差",
+      "mean_abs_shap": 0.8264,
+      "importance_share_pct": 36.93
+    },
+    {
+      "feature": "team_xp_diff",
+      "feature_zh": "团队经验差",
+      "mean_abs_shap": 0.3906,
+      "importance_share_pct": 17.46
+    },
+    {
+      "feature": "team_dragon_diff",
+      "feature_zh": "小龙数差",
+      "mean_abs_shap": 0.3047,
+      "importance_share_pct": 13.62
+    },
+    {
+      "feature": "bot_gold_diff",
+      "feature_zh": "下路对位经济差",
+      "mean_abs_shap": 0.1476,
+      "importance_share_pct": 6.6
+    },
+    {
+      "feature": "team_kill_diff",
+      "feature_zh": "团队击杀差",
+      "mean_abs_shap": 0.1151,
+      "importance_share_pct": 5.14
+    },
+    {
+      "feature": "sup_gold_diff",
+      "feature_zh": "辅助对位经济差",
+      "mean_abs_shap": 0.1107,
+      "importance_share_pct": 4.95
+    },
+    {
+      "feature": "jg_gold_diff",
+      "feature_zh": "打野对位经济差",
+      "mean_abs_shap": 0.0926,
+      "importance_share_pct": 4.14
+    },
+    {
+      "feature": "mid_gold_diff",
+      "feature_zh": "中单对位经济差",
+      "mean_abs_shap": 0.0699,
+      "importance_share_pct": 3.12
+    },
+    {
+      "feature": "team_cs_diff",
+      "feature_zh": "团队补刀差",
+      "mean_abs_shap": 0.0606,
+      "importance_share_pct": 2.71
+    },
+    {
+      "feature": "team_void_grub_diff",
+      "feature_zh": "虚空巢虫差",
+      "mean_abs_shap": 0.0602,
+      "importance_share_pct": 2.69
+    },
+    {
+      "feature": "top_gold_diff",
+      "feature_zh": "上单对位经济差",
+      "mean_abs_shap": 0.042,
+      "importance_share_pct": 1.88
+    },
+    {
+      "feature": "team_tower_diff",
+      "feature_zh": "防御塔差",
+      "mean_abs_shap": 0.0173,
+      "importance_share_pct": 0.77
+    },
+    {
+      "feature": "team_inhibitor_diff",
+      "feature_zh": "水晶差",
+      "mean_abs_shap": 0.0,
+      "importance_share_pct": 0.0
+    },
+    {
+      "feature": "team_herald_diff",
+      "feature_zh": "峡谷先锋差",
+      "mean_abs_shap": 0.0,
+      "importance_share_pct": 0.0
+    },
+    {
+      "feature": "team_baron_diff",
+      "feature_zh": "纳什男爵差",
+      "mean_abs_shap": 0.0,
+      "importance_share_pct": 0.0
+    }
+  ],
+  "champion_clustering_summary": {
+    "champions_clustered": 167,
+    "n_clusters": 4,
+    "silhouette_score": 0.2188,
+    "archetype_counts": {
+      "对线强势难终结 (Lane-Only Bullies)": 51,
+      "弱势/高难度英雄 (Underperforming)": 47,
+      "前期强势版本之子 (Early Snowballers)": 38,
+      "中后期发力大核 (Late Scalers)": 31
+    }
+  },
+  "top_10_item_spikes_15m": [
+    {
+      "item_id": 3041,
+      "item_name": "Mejai's Soulstealer",
+      "completions_by_15m": 1746,
+      "win_rate_pct": 78.98
+    },
+    {
+      "item_id": 3031,
+      "item_name": "Infinity Edge",
+      "completions_by_15m": 2109,
+      "win_rate_pct": 71.03
+    },
+    {
+      "item_id": 6675,
+      "item_name": "Navori Flickerblade",
+      "completions_by_15m": 1017,
+      "win_rate_pct": 69.81
+    },
+    {
+      "item_id": 4645,
+      "item_name": "Shadowflame",
+      "completions_by_15m": 1209,
+      "win_rate_pct": 64.6
+    },
+    {
+      "item_id": 3004,
+      "item_name": "Manamune",
+      "completions_by_15m": 1437,
+      "win_rate_pct": 61.66
+    },
+    {
+      "item_id": 3124,
+      "item_name": "Guinsoo's Rageblade",
+      "completions_by_15m": 2237,
+      "win_rate_pct": 61.42
+    },
+    {
+      "item_id": 6670,
+      "item_name": "Noonquiver",
+      "completions_by_15m": 1757,
+      "win_rate_pct": 61.18
+    },
+    {
+      "item_id": 4633,
+      "item_name": "Riftmaker",
+      "completions_by_15m": 1245,
+      "win_rate_pct": 57.43
+    },
+    {
+      "item_id": 6695,
+      "item_name": "Serpent's Fang",
+      "completions_by_15m": 1422,
+      "win_rate_pct": 57.31
+    },
+    {
+      "item_id": 6696,
+      "item_name": "Axiom Arc",
+      "completions_by_15m": 4421,
+      "win_rate_pct": 57.02
+    }
+  ]
+}
